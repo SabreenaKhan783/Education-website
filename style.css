@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* navbar */
+header {
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 20px;
+    font-family: "Lobster", sans-serif;
+    font-weight: 400;
+    background-color: rgb(9, 9, 72);
+}
+
+.main {
+    display: flex;
+    align-items: center;
+}
+
+.main a {
+    color: #e7792b;
+    font-size: 25px;
+    text-decoration: none;
+    padding: 0px 20px;
+    font-weight: 600;
+}
+
+
+/* navbar end */
+/* hero section */
+.hero-sect {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('images/classroom.jpg');
+    background-size: cover;
+}
+
+.hero-sect::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(72, 71, 71, 0.7);
+    left: 0;
+    top: 0;
+}
+
+.sect-1 {
+    position: relative;
+    font-size: 2.5rem;
+    font-family: "Bungee Spice", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* hero-sect end */
+/* main-sect */
+.main-sect {
+    position: relative;
+    width: 100%;
+    height: auto;
+    margin-top: 25px;
+    font-family: "Boldonse", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    background-color: #f5f5f5;
+}
+
+.main-sect h2 {
+    font-size: 2rem;
+    color: rgba(9, 75, 206, 0.991);
+    margin-top: 10px;
+
+}
+
+.boxes-container {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.boxes::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(3, 34, 80, 0.72);
+    left: 0;
+    top: 0;
+    z-index: -1;
+}
+
+.boxes-header {
+    --end-width: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 0px;
+    background-color: rgb(9, 9, 72);
+    border: 2px solid white;
+    border-radius: 8px;
+    animation: open 4s forwards;
+}
+
+.boxes {
+    --end-width: 300px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 0px;
+    overflow: hidden;
+    height: 200px;
+    color: rgb(227, 231, 238);
+    font-weight: 600;
+    background-image: url('images/libary.jpg');
+    border: 2px solid rgb(9, 9, 72);
+    border-radius: 10px;
+    animation: open 4s forwards;
+    z-index: 1;
+}
+
+.boxes-header h3 {
+    font-size: 1rem;
+}
+
+.boxes i {
+    color: #e7792b;
+    font-size: 25px;
+    margin-top: 5px;
+}
+
+.boxes p {
+    color: #f5f5f5;
+    font-size: 15px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+@keyframes open {
+    from{
+        width: 0;
+    }
+    to{
+        width: var(--end-width); 
+    }
+}
+@media screen and (max-width:768px) {
+    header {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .main {
+        flex-direction: column;
+
+    }
+
+    .boxes-container {
+        flex-direction: column;
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+    }
+}
+.fa-facebook-f:hover,
+.fa-linkedin:hover {
+    color: rgb(0, 17, 255);
+}
+
+.fa-google:hover,
+.fa-instagram:hover {
+    color: rgb(222, 11, 222);
+}
+
+
+.bg-color {
+    background-color: rgb(9, 9, 72);
+    color: white;
+}
